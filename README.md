@@ -4,7 +4,7 @@
 
 ## 下載
 
-**[下載遊戲 steel-salient.html](https://github.com/yintsun66-tech/steel-salient-download/releases/latest/download/steel-salient.html)**（約 17 MB，不用登入）
+**[下載遊戲 steel-salient.html](https://github.com/yintsun66-tech/steel-salient-download/releases/latest/download/steel-salient.html)**（約 18 MB，不用登入）
 
 1. 按上面的連結，把檔案存到電腦。
 2. 雙擊檔案，用 Chrome 或 Edge 開啟。
@@ -14,6 +14,7 @@
 ## 怎麼玩
 
 - 左鍵選部隊（`Ctrl`＋`A` 全選），右鍵點要去的地方，部隊就會攻擊前進。
+- 遭遇戰一開始就有六輛戰車列陣，按 `1` 選取整組。
 - 佔點、修車、交戰與殘血後退都會自動進行。
 - `W` `A` `S` `D` 移動畫面，滾輪拉近拉遠，`Q` 打開生產欄，`F1` 看完整說明。
 - 選一輛戰車按 `0` 可以親自駕駛：`W` `S` 前進後退，`A` `D` 轉向，滑鼠瞄準，左鍵開火，右鍵瞄準鏡，`0` 或 `Esc` 離開。擋路的殘骸可以直接頂開。
