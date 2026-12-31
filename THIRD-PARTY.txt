@@ -52,6 +52,9 @@ SOFTWARE.
 
 ----------------------------------------
 
-地面貼圖 — Poly Haven（https://polyhaven.com），CC0 1.0 公眾領域貢獻宣告
+貼圖與環境光 — Poly Haven（https://polyhaven.com），CC0 1.0 公眾領域貢獻宣告
 
-leafy_grass、grass_path_2、dirt_floor；經過改製。
+地面：leafy_grass、grass_path_2、dirt_floor。
+建築：red_brick_03、white_plaster_02、roof_tiles。
+鋼板：metal_plate_02。環境光：kloofendal_43d_clear。
+經過改製。
