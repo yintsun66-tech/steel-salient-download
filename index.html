@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>鋼鐵突出部</title>
+<link rel="icon" href="data:,">
+  
+  <link rel="stylesheet" crossorigin href="./assets/style-BzxH0YVk.css">
+<meta name="description" content="架空庫爾斯克戰車大會戰的 3D 即時戰略遊戲，用瀏覽器直接玩">
+<meta property="og:title" content="鋼鐵突出部"><meta property="og:description" content="架空庫爾斯克戰車大會戰的 3D 即時戰略遊戲，用瀏覽器直接玩"><meta name="theme-color" content="#1b1e16">
+</head>
+<body><div id="app"><div class="menu"><div class="load"><h2>鋼鐵突出部</h2><p id="boot">下載遊戲</p><div class="pb"><i id="bar" style="width:2%"></i></div><p>第一次約 20 MB，建議用電腦玩，手機請橫放。v0.26.0</p></div></div></div>
+<script>
+(async()=>{
+  const need={"assets/index-bIXk4ir5.js":9403531,"models.bin":12036887},all=Object.values(need).reduce((a,b)=>a+b,0),got={},$=i=>document.getElementById(i)
+  const show=()=>{const n=Object.values(got).reduce((a,b)=>a+b,0),p=Math.min(1,n/all);if($('bar')){$('bar').style.width=(2+p*98)+'%';$('boot').textContent='下載遊戲 '+Math.round(p*100)+'%'}}
+  // 先整個讀完並放進瀏覽器快取，接著載入程式時直接取用
+  const pull=async f=>{const r=await fetch(f);if(!r.ok)throw Error(f+' '+r.status);const d=r.body.getReader();got[f]=0;for(;;){const {done,value}=await d.read();if(done)break;got[f]+=value.length;show()}}
+  try{
+    await Promise.all(Object.keys(need).map(pull));$('boot').textContent='啟動中'
+    await import('./assets/index-bIXk4ir5.js')
+  }catch(e){
+    console.error(e);$('app').innerHTML='<div class="menu"><div class="load"><h2>下載沒有完成</h2><p>請確認網路連線，再試一次。</p><button onclick="location.reload()">重新載入</button></div></div>'
+  }
+})()
+</script></body>
+</html>
