@@ -4,13 +4,13 @@
 
 ## 直接玩
 
-**[在瀏覽器開啟遊戲](https://yintsun66-tech.github.io/steel-salient-download/)**，不用下載檔案，也不用登入。第一次開啟約需載入 20 MB，之後會快很多。
+**[在瀏覽器開啟遊戲](https://yintsun66-tech.github.io/steel-salient-download/)**，不用下載檔案，也不用登入。第一次開啟約需載入 21 MB，之後會快很多。
 
 用 Chrome 或 Edge，建議用電腦、滑鼠和鍵盤。手機和平板橫放有觸控操作，但還沒在實機上測過。
 
 ## 下載離線版
 
-**[下載遊戲 steel-salient.html](https://github.com/yintsun66-tech/steel-salient-download/releases/latest/download/steel-salient.html)**（v0.27.0，約 24 MB，不用登入）
+**[下載遊戲 steel-salient.html](https://github.com/yintsun66-tech/steel-salient-download/releases/latest/download/steel-salient.html)**（v0.28.0，約 25 MB，不用登入）
 
 1. 按上面的連結，把檔案存到電腦。
 2. 雙擊檔案，用 Chrome 或 Edge 開啟。
